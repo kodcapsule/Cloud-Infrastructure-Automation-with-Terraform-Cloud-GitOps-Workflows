@@ -5,7 +5,6 @@
 *.tfstate
 *.tfstate.*
 *.tfstate.backup
-*.lock.hcl
 server.tfstate
 
 # Crash log files
@@ -18,6 +17,9 @@ crash.*.log
 # to change depending on the environment.
 *.tfvars
 *.tfvars.json
+
+# Keep the example file
+!terraform.tfvars.example
 
 # Ignore override files as they are usually used to override resources locally and so
 # are not checked in
@@ -33,7 +35,8 @@ override.tf.json
 # !example_override.tf
 
 # Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
-# example: *tfplan*
+*.tfplan
+tfplan
 
 # Ignore CLI configuration files
 .terraformrc
